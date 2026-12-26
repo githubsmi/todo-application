@@ -1,0 +1,430 @@
+
+/* =================================
+   MY DAILY TASKS - PINK DREAM THEME
+================================= */
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Styling */
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #f3eaff, #fff5f7);
+    color: #55445c;
+    line-height: 1.6;
+    padding: 35px 20px;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #f5d5e8, #ead5f5);
+    padding: 18px 15px;
+    margin: 0 0 25px 0;
+    border-radius: 0 0 22px 22px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(180, 110, 160, 0.10);
+}
+
+header h1 {
+    color: #a64d79;
+    font-size: 38px;
+    margin: 0 0 10px;
+}
+
+header p {
+    color: #76556f;
+    margin: 5px 0;
+}
+
+/* Main Container */
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Sections */
+section {
+    background: rgba(255, 255, 255, 0.92);
+    padding: 28px;
+    margin-bottom: 25px;
+    border: 1px solid #f8dce9;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(196, 117, 157, 0.10);
+}
+
+section h2 {
+    color: #b75d91;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+form label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #8d6384;
+}
+
+form input,
+form select {
+    padding: 12px;
+    border: 1px solid #efd2e1;
+    border-radius: 12px;
+    background-color: #fff8fb;
+    color: #654e66;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    border-color: #d783b0;
+    box-shadow: 0 0 0 4px rgba(215, 131, 176, 0.15);
+}
+
+/* All Buttons */
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #e69abd, #bd8cce);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(190, 115, 163, 0.25);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+/* Filter Buttons */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+nav button {
+    background: #f8e7f1;
+    color: #a65c8c;
+    border: 1px solid #f1d2e3;
+}
+
+nav button:hover {
+    background: #d98bb4;
+    color: white;
+}
+
+/* Task List */
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+    border: 1px solid #f4dfeb;
+    border-radius: 16px;
+    background: #fff9fc;
+    transition: all 0.3s ease;
+}
+
+li:hover {
+    transform: translateY(-3px);
+    background: #fff2f8;
+    box-shadow: 0 7px 18px rgba(195, 122, 161, 0.12);
+}
+
+li label {
+    flex: 1;
+    font-weight: 600;
+    color: #674e68;
+}
+
+/* Checkboxes */
+input[type="checkbox"] {
+    accent-color: #d77da9;
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+/* Priority Labels */
+.priority {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.high {
+    background: #ffe0eb;
+    color: #cf5480;
+}
+
+.medium {
+    background: #fff0d8;
+    color: #bd8740;
+}
+
+.low {
+    background: #e3f4e6;
+    color: #579568;
+}
+
+/* Due Dates */
+.due-date {
+    color: #a18aa0;
+    font-size: 13px;
+}
+
+/* Edit and Delete Buttons */
+li button {
+    padding: 8px 14px;
+    font-size: 12px;
+}
+
+li button:last-child {
+    background: #ed91a5;
+}
+
+li button:last-child:hover {
+    background: #d96d89;
+}
+
+/* Completed Tasks */
+li:has(input[type="checkbox"]:checked) label {
+    text-decoration: line-through;
+    color: #b7a6b4;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #a78da4;
+    font-size: 13px;
+    margin-top: 35px;
+    padding: 15px;
+}
+
+/* Smooth Page Appearance */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Selection Color */
+::selection {
+    background: #f3c4dc;
+    color: #754568;
+}
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+/* Tablets and smaller screens */
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    main {
+        width: 100%;
+        padding: 20px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    form input,
+    form select,
+    form button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    nav button {
+        flex: 1 1 auto;
+    }
+
+    li {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    li button {
+        margin-top: 5px;
+    }
+
+    .priority,
+    .due-date {
+        margin-top: 5px;
+    }
+}
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    main {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    section {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    input,
+    select,
+    form button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    ul {
+        padding-left: 0;
+    }
+
+    li {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    li button {
+        margin-top: 8px;
+    }
+
+    footer {
+        font-size: 13px;
+        text-align: center;
+    }
+
+    /* Align form labels to the left on mobile */
+    form label {
+        display: block;
+        text-align: left;
+        width: 100%;
+    }
+
+    form {
+        align-items: stretch;
+    }
+
+    form input,
+    form select {
+        text-align: left;
+    }
+
+        /* Align checkbox and task title */
+    .task-heading {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-align: left;
+    }
+
+    .task-heading input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        flex-shrink: 0;
+        margin: 0;
+    }
+
+    .task-heading label {
+        flex: 1;
+        text-align: left;
+        margin: 0;
+    }
+
+        /* Keep Edit and Delete buttons side by side */
+    .task-actions {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .task-actions button {
+        flex: 1;
+        width: auto;
+        margin-top: 8px;
+    }
+}
