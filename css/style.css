@@ -422,9 +422,15 @@ html {
         width: 100%;
     }
 
-    .task-actions button {
-        flex: 1;
-        width: auto;
-        margin-top: 8px;
+        .task-actions button {
+            flex: 1;
+            width: auto;
+            margin-top: 8px;
+        }
+        .task-actions {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 10px;
     }
 }
